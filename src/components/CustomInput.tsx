@@ -1,4 +1,5 @@
 import React from 'react';
+
 import {
   TextInput,
   StyleSheet,
@@ -32,6 +33,7 @@ const CustomInput: React.FC<CustomInputProps> = ({
       <TextInput
         style={styles.input}
         placeholder={placeholder}
+        placeholderTextColor="#94a3b8"
         value={value}
         onChangeText={onChangeText}
         secureTextEntry={secureTextEntry}
@@ -42,22 +44,25 @@ const CustomInput: React.FC<CustomInputProps> = ({
 
 const styles = StyleSheet.create({
   container: {
-    marginBottom: 15,
+    marginBottom: 18,
     width: '100%',
   },
 
   label: {
-    marginBottom: 5,
+    marginBottom: 8,
     fontWeight: '600',
-    color: '#333',
+    color: '#1e293b',
+    fontSize: 15,
   },
 
   input: {
-    backgroundColor: '#f9f9f9',
+    backgroundColor: '#f3ecf0',
     borderWidth: 1,
-    borderColor: '#ddd',
-    padding: 12,
-    borderRadius: 10,
+    borderColor: '#cbd5e1',
+    padding: 14,
+    borderRadius: 14,
+    fontSize: 15,
+    color: '#0f172a',
   },
 });
 

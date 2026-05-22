@@ -1,4 +1,5 @@
 import React from 'react';
+
 import {
   TouchableOpacity,
   Text,
@@ -19,17 +20,17 @@ const CustomButton: React.FC<CustomButtonProps> = ({
   disabled = false,
 }) => {
   const getBackgroundColor = () => {
-    if (disabled) return '#A0A0A0';
+    if (disabled) return '#c2b1be';
 
     switch (variant) {
       case 'secondary':
-        return '#2ecc71';
+        return '#19afeb';
 
       case 'danger':
-        return '#e74c3c';
+        return '#4461ef';
 
       default:
-        return '#3498db';
+        return '#3e44ee';
     }
   };
 
@@ -37,6 +38,7 @@ const CustomButton: React.FC<CustomButtonProps> = ({
     <TouchableOpacity
       onPress={onPress}
       disabled={disabled}
+      activeOpacity={0.8}
       style={[
         styles.container,
         {
@@ -53,17 +55,18 @@ const CustomButton: React.FC<CustomButtonProps> = ({
 
 const styles = StyleSheet.create({
   container: {
-    paddingVertical: 14,
+    paddingVertical: 15,
     paddingHorizontal: 24,
-    borderRadius: 10,
+    borderRadius: 14,
     alignItems: 'center',
-    marginVertical: 5,
+    marginVertical: 6,
   },
 
   text: {
     color: '#fff',
     fontSize: 16,
     fontWeight: 'bold',
+    letterSpacing: 0.5,
   },
 });
 

@@ -5,6 +5,7 @@ import {
   StyleSheet,
   Alert,
   Text,
+  StatusBar,
 } from 'react-native';
 
 import Card from './src/components/Card';
@@ -24,8 +25,14 @@ export default function App() {
 
   return (
     <View style={styles.container}>
+      <StatusBar barStyle="light-content" />
+
       <Text style={styles.title}>
-        React Native Login UI
+        Zenith Access
+      </Text>
+
+      <Text style={styles.subtitle}>
+        Silakan login untuk melanjutkan
       </Text>
 
       <Card>
@@ -72,16 +79,23 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#eef2f5',
+    backgroundColor: '#e32b90',
     justifyContent: 'center',
     padding: 20,
   },
 
   title: {
-    fontSize: 28,
+    fontSize: 34,
     fontWeight: 'bold',
-    marginBottom: 20,
     textAlign: 'center',
-    color: '#222',
+    color: '#ffffff',
+  },
+
+  subtitle: {
+    textAlign: 'center',
+    color: '#cbd5e1',
+    marginBottom: 25,
+    marginTop: 8,
+    fontSize: 15,
   },
 });
